@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">ComunidadFrontMobile</string>
+    
+    <!-- Login Screen -->
+    <string name="app_title">Sistema Municipal</string>
+    <string name="login_subtitle">Ingresa tus datos para continuar</string>
+    <string name="iniciar_sesion">Iniciar Sesión</string>
+    <string name="ingresa_credenciales">Ingresa tus credenciales</string>
+    <string name="codigo_usuario">Código de Usuario</string>
+    <string name="hint_user_code">Ej: PERO01</string>
+    <string name="contrasena">Contraseña</string>
+    <string name="hint_password">Ingresa tu contraseña</string>
+    <string name="btn_iniciar_sesion">Iniciar Sesión</string>
+    <string name="logo_description">Logo Sistema Municipal</string>
+    
+    <!-- Tasks Screen -->
+    <string name="mis_tareas">Mis Tareas</string>
+    <string name="pendientes">Pendientes</string>
+    <string name="en_progreso">En Progreso</string>
+    <string name="completadas">Completadas</string>
+    <string name="eventos_proximos">Eventos Próximos</string>
+    <string name="ver_reuniones_actividades">Ver reuniones y actividades</string>
+    <string name="tareas_activas">Tareas Activas</string>
+    <string name="tareas_completadas">Tareas Completadas</string>
+    
+    <!-- Task Details -->
+    <string name="emergencia">EMERGENCIA</string>
+    <string name="pendiente">Pendiente</string>
+    <string name="completada">Completada</string>
+    <string name="fecha_y_hora">Fecha y Hora</string>
+    <string name="ubicacion">Ubicación</string>
+    <string name="progreso">Progreso</string>
+    <string name="ver_detalles_y_registrar_avance">Ver Detalles y Registrar Avance</string>
+    
+    <!-- Task Detail Screen -->
+    <string name="volver">Volver a tareas</string>
+    <string name="informacion">Información</string>
+    <string name="personal_asignado">Personal Asignado</string>
+    <string name="descripcion">Descripción</string>
+    <string name="evidencias">Evidencias</string>
+    <string name="foto">Foto</string>
+    <string name="audio">Audio</string>
+    <string name="voucher">Voucher</string>
+    <string name="incidencias">Incidencias</string>
+    <string name="reportar_incidencia">Reportar Incidencia</string>
+    <string name="guardar_progreso">Guardar Progreso</string>
+    <string name="completar_tarea">Completar Tarea</string>
+    
+    <!-- Events Screen -->
+    <string name="total">Total</string>
+    <string name="confirmados">Confirmados</string>
+    <string name="reunion">Reunión</string>
+    <string name="inspeccion">Inspección</string>
+    <string name="fecha">Fecha</string>
+    <string name="hora">Hora</string>
+    <string name="participantes">Participantes</string>
+    <string name="confirmar_asistencia">Confirmar Asistencia</string>
+    <string name="asistencia_confirmada">Asistencia Confirmada</string>
+</resources>

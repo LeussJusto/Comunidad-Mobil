@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permisos de red -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    
+    <!-- Permiso de notificaciones (Android 13+) -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    
+    <!-- Permisos de cámara y audio -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="28" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+    
+    <!-- Características -->
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-feature android:name="android.hardware.microphone" android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Material3.Light.NoActionBar"
+        android:usesCleartextTraffic="true">
+        
+        <!-- MainActivity - Login Screen -->
+        <activity
+            android:name=".presentation.ui.login.MainActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        
+        <!-- TasksActivity - Main Tasks Screen -->
+        <activity
+            android:name=".presentation.ui.tasks.TasksActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        
+        <!-- TaskDetailActivity - Task Detail Screen -->
+        <activity
+            android:name=".presentation.ui.taskdetail.TaskDetailActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        
+        <!-- EvidenceListActivity - Evidence List Screen -->
+        <activity
+            android:name="com.comunidad.mobile.presentation.ui.evidencelist.EvidenceListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        
+        <!-- EventsActivity - Events Screen -->
+        <activity
+            android:name=".presentation.ui.events.EventsActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        
+        <!-- NotificationsActivity - Notifications Screen -->
+        <activity
+            android:name=".presentation.ui.notifications.NotificationsActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        
+        <!-- FileProvider para compartir archivos (cámara, audio) -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+    </application>
+
+</manifest>
